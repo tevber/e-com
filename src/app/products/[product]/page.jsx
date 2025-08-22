@@ -61,7 +61,7 @@ const Page = () => {
             Home /{" "}
           </div>
           <div
-            onClick={() => router.push("/product?page=1")}
+            onClick={() => router.push("/products?page=1")}
             className="text-gray-500 mr-2 ml-2 underline-offset-4 hover:underline"
           >
             Products{" "}
